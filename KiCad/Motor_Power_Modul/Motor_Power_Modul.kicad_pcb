@@ -2045,7 +2045,7 @@
 		(property "Reference" "HS1"
 			(at 11.9 -2.5 180)
 			(layer "F.SilkS")
-			(uuid "244f6f87-7801-48c0-a773-175f4358c506")
+			(uuid "497104cb-6bcd-4b00-b1e2-6cef85f768cd")
 			(effects
 				(font
 					(size 1 1)
@@ -2056,7 +2056,7 @@
 		(property "Value" "Heatsink"
 			(at 11.89 8.38 0)
 			(layer "F.Fab")
-			(uuid "7552904c-4114-42c2-b327-4a957603eb54")
+			(uuid "49bb9873-97c0-4dff-848c-7533458537c4")
 			(effects
 				(font
 					(size 1 1)
@@ -2069,7 +2069,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "660a0359-b799-4d16-ae5e-64438e2efd09")
+			(uuid "3259aa08-d0d5-4e6d-8c41-114161523466")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2082,7 +2082,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "34eb99d7-f9d0-43bc-8561-0443de39fccb")
+			(uuid "45d80f1d-8475-4b5d-bb01-47e9740ff58e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4988,7 +4988,7 @@
 		(property "Reference" "C4"
 			(at -0.6 2.21 0)
 			(layer "F.SilkS")
-			(uuid "a508eb12-30cb-4b27-9ef5-98ed92a35194")
+			(uuid "e5a38364-77d6-45c1-a674-ade14dca4b5e")
 			(effects
 				(font
 					(size 1 1)
@@ -4999,7 +4999,7 @@
 		(property "Value" "100n"
 			(at 2.5 2.5 0)
 			(layer "F.Fab")
-			(uuid "4a96627d-ab3c-48bc-87a5-199f603a94c5")
+			(uuid "531f72ef-afdb-419f-847f-f2be499554f6")
 			(effects
 				(font
 					(size 1 1)
@@ -5012,7 +5012,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "857b972b-29bc-4cea-94da-bd995a04168a")
+			(uuid "3dbaf258-5384-4d64-bf36-b4eef14ce4e0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5025,7 +5025,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bbe1c3ff-94e0-4cfe-acde-b4bc5268479e")
+			(uuid "c0dc447c-1d88-4988-9256-e34b4953b6c5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5238,7 +5238,7 @@
 	(footprint "MountingHole:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
 		(uuid "b2dfab45-bfe4-4bdb-bc2e-34d4bcccf302")
-		(at 151.52 103.9)
+		(at 151.47 103.9)
 		(descr "Mounting Hole 3.2mm, no annular, M3")
 		(tags "mounting hole 3.2mm no annular m3")
 		(property "Reference" "H1"
@@ -7736,6 +7736,14 @@
 				)
 			)
 		)
+	)
+	(segment
+		(start 150.41 104.76)
+		(end 150.33 104.68)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "de9e6097-4fdd-42be-b3f4-770156d5d8f4")
 	)
 	(segment
 		(start 108.185 129.19)
