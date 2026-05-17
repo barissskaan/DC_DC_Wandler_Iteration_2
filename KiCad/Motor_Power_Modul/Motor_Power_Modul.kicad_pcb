@@ -713,13 +713,13 @@
 	(footprint "Connector_Phoenix_MSTB:PhoenixContact_MSTBVA_2,5_2-G-5,08_1x02_P5.08mm_Vertical"
 		(layer "F.Cu")
 		(uuid "5105fba3-2cb7-436e-aead-3ab447ca7155")
-		(at 148.58 119.0175 180)
+		(at 148.83 119.0075 180)
 		(descr "Generic Phoenix Contact connector footprint for: MSTBVA_2,5/2-G-5,08; number of pins: 02; pin pitch: 5.08mm; Vertical || order number: 1755736 12A || order number: 1924305 16A (HC)")
 		(tags "phoenix_contact connector MSTBVA_01x02_G_5.08mm")
 		(property "Reference" "J2"
 			(at 2.54 -6 0)
 			(layer "F.SilkS")
-			(uuid "e8732171-83e4-4fb6-953d-442ced15c5b4")
+			(uuid "cca1e283-0eca-4855-8160-e4b934ab19be")
 			(effects
 				(font
 					(size 1 1)
@@ -730,7 +730,7 @@
 		(property "Value" "Conn_01x02"
 			(at 2.54 5 0)
 			(layer "F.Fab")
-			(uuid "7bb5ca4e-0209-49c2-9f72-c1fa04afd4fe")
+			(uuid "8eb9e3ca-6b5e-48de-8e0e-4cdc91f3b1c9")
 			(effects
 				(font
 					(size 1 1)
@@ -743,7 +743,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7c08e50b-026f-401b-9517-e919e44385a1")
+			(uuid "3b7d42f7-984e-471b-99e4-d2597029bf42")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -756,7 +756,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3fc4da85-824f-4e6a-a8af-4e6aa2cdec1f")
+			(uuid "fe6524e9-8d8c-48ff-b0c3-6668a36f3bef")
 			(effects
 				(font
 					(size 1.27 1.27)
